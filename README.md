@@ -1,17 +1,3 @@
-# weatherapp
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="780" height="1688" alt="home_screen" src="https://github.com/user-attachments/assets/a4400fc7-b949-4693-8ccb-ca025868433f" />
+<img width="780" height="1688" alt="error_screen" src="https://github.com/user-attachments/assets/baa8ecce-e17a-4e65-ad3d-57aa17d209a1" />
+<img width="780" height="1688" alt="loading_screen" src="https://github.com/user-attachments/assets/9891c8a9-d44d-49b1-b0d2-3197ebc06131" />
